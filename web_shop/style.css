@@ -1,5 +1,6 @@
         body {
             background-image: linear-gradient(grey, rgb(85, 85, 85));
+            /* background-color: rgb(74, 169, 198); */
             min-height: 100vh;
         }
 
@@ -47,6 +48,7 @@
             border-radius: 20px;
             border-width: 4px;
             border-color: white;
+            z-index: 10;
         }
 
         .price {
