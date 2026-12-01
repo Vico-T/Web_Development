@@ -76,6 +76,10 @@
             border: solid rgb(86, 86, 86)
         }
 
+        input.knop{
+            cursor: pointer;
+        }
+
         /* cards */
         .producten {
             display: flex;

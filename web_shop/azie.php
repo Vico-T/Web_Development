@@ -1,6 +1,5 @@
   <?php
   include('includes/header.php');
-    include ('includes/db.php');
      $producten = $pdo->query("SELECT * FROM producten WHERE id<7")->fetchAll();
   ?>
 

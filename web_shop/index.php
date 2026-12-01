@@ -1,7 +1,6 @@
     <?php
     include ('includes/header.php');
     include ('includes/scrollbalk.php');
-    include ('includes/db.php');
      $producten_deel1 = $pdo->query("SELECT * FROM producten WHERE id<7")->fetchAll();
      $producten_deel2 = $pdo->query("SELECT * FROM producten WHERE id>6")->fetchAll();
     ?>

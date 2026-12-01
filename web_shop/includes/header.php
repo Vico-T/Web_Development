@@ -25,3 +25,7 @@
                 <img src="images/shopping-cart.webp" width="30" height="30"></a>
         </div>
 </div>
+
+<?php
+include ('includes/db.php');
+?>
