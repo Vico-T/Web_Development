@@ -18,6 +18,7 @@
                     <a href="index.php">Home</a>
                     <a href="azie.php">Azië</a>
                     <a href="europa.php">Europa</a>
+                    <!-- <a href="cart.php">cart</a> -->
                     <a href="service.php">Terms and Service</a>
                 </div>
             </div>

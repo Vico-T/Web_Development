@@ -6,12 +6,12 @@
 
         /* text */
         h1 {
-            -webkit-text-stroke: 1px #c5810a;
+            -webkit-text-stroke: 1px #a10202;
             margin: 0;
         }
         .logo{
-        text-decoration: none;
-        color: black;
+            text-decoration: none;
+            color: black;
         }
 
         h2 {
@@ -20,6 +20,11 @@
             justify-content: center;
             background-color: black;
             font-family: "Fantasy", papyrus;
+        }
+
+        h3{
+            margin-bottom: 0;
+            margin-top: 0;  
         }
 
         h4 {

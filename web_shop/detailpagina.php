@@ -20,13 +20,32 @@
     <?php 
         }?>
     <p><?php echo $product_detail['omschrijving']; ?><p>
+<br>
+<form action="checkout.php">
+     <input type="hidden" name="product_id" value="<?php echo $product_detail['id'];?>">
+       <div class="optie">
+      <label for="aantal">Amount</label>
+      <select id="aantal" name="aantal">
+         <option value="1">1</option>
+         <option value="2">2</option>
+         <option value="3">3</option>
+         <option value="4">4</option>
+         <option value="5">5</option>
+      </select>
+   </div>
+   <input type="submit" value="Place Order" class="knop">
+</form>
     <?php
         }else{
         echo "no products found";
         }
     ?>
-<br>
-     <a href="checkout.php?id=<?php echo $id;?>"><button class="but">Checkout</button></a> <a href="javascript:history.back();"><button class="btnpuls">&larr; Home</button></a>
+<!-- <form action="cart.php?id=<?php echo $id?>" method="post">
+    <input type="hidden" name="product_id" value="<?php echo $_GET['aantal'];?>">
+ <input type="submit" value="Add to Cart" class="knop" name="cart">
+</form> -->
+   <br>
+<a href="javascript:history.back();"><button class="btnpuls">&larr; Home</button></a>
 <?php
     include('includes/footer.php');
 ?>
