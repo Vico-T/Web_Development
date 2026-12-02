@@ -11,9 +11,10 @@
    <h1>Check Out</h1>
    <?php if(isset($id)){
    ?>
-   <form action="bedankt.php" method="post" class="formulier">
+   <form action="bedankt.php?id=<?php echo $id?> " method="post" class="formulier">
       <input type="hidden" name="product_id" value="<?php echo $product_detail['id'];?>">
-      <h2>Bestellen: <?php echo $product_detail['naam'];?></h2>
+      <h2>Ordering: <?php echo $product_detail['naam'];?></h2>
+      <h2>Price: &euro; <?php echo $product_detail['prijs'];?></h2>
 
     <div class="gegevens">
       <label for="naam">Fist name</label>
