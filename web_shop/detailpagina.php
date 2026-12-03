@@ -7,7 +7,7 @@
         if($product_detail !== false){
     ?>
 <br>
-    <img src="images/<?php echo $product_detail['afbeelding'];?>">
+    <img src="images/<?php echo $product_detail['afbeelding'];?>" class="image">
     <h4><?php echo $product_detail['naam']; ?></h4>
     <?php if($product_detail['sale'] > "0.00")
         { ?>
@@ -40,10 +40,6 @@
         echo "no products found";
         }
     ?>
-<!-- <form action="cart.php?id=<?php echo $id?>" method="post">
-    <input type="hidden" name="product_id" value="<?php echo $_GET['aantal'];?>">
- <input type="submit" value="Add to Cart" class="knop" name="cart">
-</form> -->
    <br>
 <a href="javascript:history.back();"><button class="btnpuls">&larr; Home</button></a>
 <?php
