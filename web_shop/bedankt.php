@@ -39,18 +39,19 @@
 
 <?php 
       include('includes/header.php');
-      if(isset($_GET['product_id'])){
-          $id = $_GET['id']
-          $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
-          $stmt->execute([$id]);
-          $product_detail = $stmt->fetch();
-          $voornaam = htmlspecialchars($_POST['voornaam']);
-          $aantal = $_POST['aantal'];
-          $prijs = $product_detail['prijs'] * $aantal;
+      if(isset($_POST['product_id'])){
+        $id = $_POST['product_id'];
+        $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
+        $stmt->execute([$id]);
+        $product_detail = $stmt->fetch();
+        $voornaam = htmlspecialchars($_POST['voornaam']);
+        $aantal = $_POST[$aantal];
+        $prijs = $product_detail['prijs'] * $aantal;
+    //   }
 ?>
 
-<h3>Thank you <?php $voornaam?>!</h3>
-<h3>Your order of <?php $aantal?> <?php $product_detail['naam']?> is recieved and being processed</h3>
+<h3>Thank you <?php echo $voornaam?>!</h3>
+<h3>Your order of <?php echo $aantal?> <?php echo $product_detail['naam']?> is recieved and being processed</h3>
 <h3>Your total will be &euro;<?php $prijs?>.</h3>
 
 

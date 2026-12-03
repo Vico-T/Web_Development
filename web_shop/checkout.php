@@ -160,7 +160,7 @@
       <input type="checkbox" id="checkbox" name="checkbox" required>
    </div>
    <br>
-   <input type="submit" value="Place Order" class="knop" href="bedankt.php">
+   <input type="submit" value="Place Order" class="knop">
 </form>
 <?php
    } else {?>
