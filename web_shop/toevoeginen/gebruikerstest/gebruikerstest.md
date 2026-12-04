@@ -1,0 +1,3 @@
+- **wat** je test: het bestelproces van je webshop;
+- **voor wie** de test is: een klant van je webshop;
+- **de situatie**: bijvoorbeeld *“Je houd van wapens en wilt er 1tje kopen.”*

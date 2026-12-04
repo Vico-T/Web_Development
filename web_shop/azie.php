@@ -1,20 +1,19 @@
   <?php
-  include('includes/header.php');
-     $producten = $pdo->query("SELECT * FROM producten WHERE id<7")->fetchAll();
+    include('includes/header.php');
+    $producten = $pdo->query("SELECT * FROM producten WHERE id<7")->fetchAll();
   ?>
 
-    <h2>Azië</h2>
-   <div class="producten">
-        <!-- producten php -->
-         <?php
-         foreach ($producten as $product){
-        ?>
-            <div class="card">
+<h2>Azië</h2>
+<div class="producten">
+    <!-- producten php -->
+    <?php
+        foreach ($producten as $product){
+    ?>
+          <div class="card">
                 <br>
                 <img src="images/<?php echo $product['afbeelding'];?>">
                 <div class="card-content">
                     <h4><?php echo $product['naam']; ?></h4>
-
                     <?php if($product['sale'] > "0.00")
                     { ?>
                         <p class="sale">SALE</p>
@@ -28,10 +27,10 @@
                     <a href="detailpagina.php?id=<?php echo $product['id']?>"><button class="Details">Details</button></a>
                 </div>
             </div>
-        <?php
-        }
-        ?>   
-        </div>
-  <?php
-  include('includes/footer.php');
-  ?>
+<?php
+    }
+?>   
+</div>
+<?php
+    include('includes/footer.php');
+?>

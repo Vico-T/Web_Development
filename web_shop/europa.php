@@ -15,7 +15,6 @@
                 <img src="images/<?php echo $product['afbeelding'];?>">
                 <div class="card-content">
                     <h4><?php echo $product['naam']; ?></h4>
-
                     <?php if($product['sale'] > "0.00")
                     { ?>
                         <p class="sale">SALE</p>

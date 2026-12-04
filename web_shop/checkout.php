@@ -1,26 +1,29 @@
 <?php 
 // session_start();
-      include('includes/header.php');
-      if(isset($_GET['product_id'])){
-      $id = $_GET['product_id'];
-      $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
-      $stmt->execute([$id]);
-      $product_detail = $stmt->fetch();
-      $aantal = $_GET['aantal'];
-      $prijs = $product_detail['prijs'] * $aantal;
-      }
-      ?>
+   include('includes/header.php');
+   if(isset($_GET['product_id'])){
+   $id = $_GET['product_id'];
+   $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
+   $stmt->execute([$id]);
+   $product_detail = $stmt->fetch();
+   $aantal = $_GET['aantal'];
+   $prijs = $product_detail['prijs'] * $aantal;
+   }
+?>
 
-   <h1>Check Out</h1>
-<!-- oude werkende code -->
- <?php if(isset($id)){
-   ?>
-   <form action="bedankt.php" method="post" class="formulier">
-      <input type="hidden" name="product_id" value="<?php echo $product_detail['id'];?>">
-      <input type="hidden" name="aantal" value="<?php echo $aantal;?>">
-      <h3>Order: <?php echo $product_detail['naam'];?></h2>
-      <h3>Amount: <?php echo $aantal?></h2>
-      <h3>Price: &euro;<?php echo $prijs?>
+<h1>Check Out</h1>
+ <?php 
+   if(isset($id)){
+?>
+<!-- form -->
+<form action="bedankt.php" method="post" class="formulier">
+   <!-- stuurt gegevens op naar bedankt.php -->
+   <input type="hidden" name="product_id" value="<?php echo $product_detail['id'];?>">
+   <input type="hidden" name="aantal" value="<?php echo $aantal;?>">
+   <!-- laat zien hoeveel je van wat hebt besteld en de totaal prijs -->
+   <h3>Order: <?php echo $product_detail['naam'];?></h2>
+   <h3>Amount: <?php echo $aantal?></h2>
+   <h3>Price: &euro;<?php echo $prijs?>
 <br>
 <br>
     <div class="gegevens">
@@ -71,6 +74,7 @@
    </div>
    <input type="submit" value="Place Order" class="knop">
 </form>
+<!-- home buttons -->
 <?php
    } else {?>
    <p>No products selected</p>

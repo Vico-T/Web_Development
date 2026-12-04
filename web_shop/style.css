@@ -41,6 +41,7 @@
             size: 100px;
         }
 
+        /* prijs */
         .sale {
             background-color: red;
             display: inline-block;
