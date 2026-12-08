@@ -1,7 +1,12 @@
+        :root{
+            --hoofdkleur1: grey;
+            --hoofdkleur2: rgb(85, 85, 85);
+            --black: black;
+        }
+        
         body {
-            background-image: linear-gradient(grey, rgb(85, 85, 85));
-            /* background-color: rgb(74, 169, 198); */
             min-height: 100vh;
+            background-image: linear-gradient(var(--hoofdkleur1), var(--hoofdkleur2));
         }
 
         /* text */
@@ -11,14 +16,14 @@
         }
         .logo{
             text-decoration: none;
-            color: black;
+            color: var(--black);
         }
 
         h2 {
             color: rgb(53, 169, 3);
             display: flex;
             justify-content: center;
-            background-color: black;
+            background-color: var(--black);
             font-family: "Fantasy", papyrus;
         }
 
@@ -49,7 +54,7 @@
             height: 25px;
             padding-left: 5px;
             padding-top: 5px;
-            color: rgb(0, 0, 0);
+            color: var(--black);
             border: solid;
             border-radius: 20px;
             border-width: 4px;
@@ -93,6 +98,16 @@
             flex-wrap: wrap;
             margin-top: 1px;
         }
+
+        .producten > * {
+            animation: verschijnen 0.6s ease-out backwards;
+        }
+
+        .producten > *:nth-child(2) { animation-delay: 0.2s; }
+        .producten > *:nth-child(3) { animation-delay: 0.4s; }
+        .producten > *:nth-child(4) { animation-delay: 0.6s; }
+        .producten > *:nth-child(5) { animation-delay: 0.8s; }
+        .producten > *:nth-child(6) { animation-delay: 0.9s; }
 
         .card {
             width: 325px;
@@ -147,7 +162,7 @@
         .gegevens select {
             width: 15%;
             padding: 4px;
-            border: 2px solid black;
+            border: 2px solid var(--black);
             border-radius: 40px;
             font-size: 12px;
         }
@@ -161,7 +176,7 @@
         .optie input,
         .optie select {
             padding: 4px;
-            border: 2px solid black;
+            border: 2px solid var(--black);
             border-radius: 40px;
             font-size: 12px;
         }
@@ -294,5 +309,14 @@
 
         .logo a {
             text-decoration: none;
-            color:#000000
+            color: var(--black);
+        }
+
+
+
+        @keyframes verschijnen {
+            from{opacity: 0;
+            transform: translateY(30px);}
+            to{opacity: 1;
+            transform: translateY(0);}
         }
