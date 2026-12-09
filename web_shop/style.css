@@ -144,6 +144,18 @@
         }
 
         /* checkout forum */
+        .e-mail label::after{
+            content: "📧";
+            display: inline-block;
+            width: 60px;
+            height: 4px;
+            margin-top: 8px;
+        }
+
+
+        
+    
+
         .formulier {
             max-width: 1000px;
         }

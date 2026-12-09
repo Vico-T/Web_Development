@@ -46,7 +46,7 @@
     ?>
    <br>
    <!-- buttons voor naar home page -->
-<a href="javascript:history.back();"><button class="btnpuls">&larr; Home</button></a>
+<a href="javascript:history.back();"><button class="btnpuls">&larr  ; Home</button></a>
 <?php
     include('includes/footer.php');
 ?>

@@ -37,8 +37,10 @@
    </div>
 
    <div class="gegevens">
-      <label for="e-mail">E-mail</label>
-      <input type="email" id="e-mail" name="e-mail" placeholder="som3thing@gmail.com" required>
+      <div class="e-mail">
+         <label for="e-mail">E-mail</label>
+         <input type="email" id="e-mail" name="e-mail" placeholder="som3thing@gmail.com" required>
+      </div>
    </div>
 
    <div class="optie">
